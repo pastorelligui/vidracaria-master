@@ -1,184 +1,180 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vidraçaria Master | Engenharia de Grande Porte</title>
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@700&display=swap" rel="stylesheet">
-
-    <style>
-        :root {
-            --primary: #1A252F;
-            --accent: #D4AF37;
-            --dark: #121212;
-            --gray-bg: #f9f9f9;
-            --white: #FFFFFF;
-            --transition: all 0.4s ease;
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
-        body { font-family: 'Inter', sans-serif; background-color: var(--white); color: var(--dark); line-height: 1.6; }
-
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 5%; }
-
-        /* Header */
-        header { background: rgba(18, 18, 18, 0.98); padding: 15px 0; position: fixed; width: 100%; z-index: 1000; }
-        nav { display: flex; justify-content: space-between; align-items: center; }
-        .logo { font-family: 'Montserrat', sans-serif; color: var(--white); font-size: 1.4rem; letter-spacing: 2px; text-decoration: none; }
-        .logo span { color: var(--accent); }
-        .nav-links { display: flex; list-style: none; }
-        .nav-links li a { color: var(--white); text-decoration: none; margin-left: 30px; font-size: 0.85rem; text-transform: uppercase; transition: var(--transition); }
-        .nav-links li a:hover { color: var(--accent); }
-
-        /* Hero */
-        .hero { 
-            height: 100vh; 
-            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070') center/cover;
-            display: flex; align-items: center; color: var(--white);
-        }
-        .hero h1 { font-family: 'Montserrat', sans-serif; font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 20px; }
-        .hero p { font-size: 1.1rem; max-width: 600px; margin-bottom: 30px; opacity: 0.9; }
-
-        /* Botões */
-        .btn { padding: 15px 30px; text-decoration: none; font-weight: 600; display: inline-block; transition: var(--transition); text-transform: uppercase; font-size: 0.8rem; border-radius: 2px; }
-        .btn-primary { background: var(--accent); color: var(--dark); border: 2px solid var(--accent); }
-        .btn-primary:hover { background: transparent; color: var(--accent); }
-
-        /* Seções */
-        section { padding: 100px 0; }
-        .section-title { text-align: center; margin-bottom: 60px; }
-        .section-title h2 { font-family: 'Montserrat', sans-serif; font-size: 2rem; color: var(--primary); text-transform: uppercase; }
-        .underline { width: 50px; height: 3px; background: var(--accent); margin: 15px auto; }
-
-        /* SERVIÇOS (A Seção que faltava) */
-        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
-        .service-card { padding: 40px; background: var(--gray-bg); border-top: 4px solid transparent; transition: var(--transition); }
-        .service-card:hover { border-top-color: var(--accent); transform: translateY(-5px); background: white; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
-        .service-card i { font-size: 2.5rem; color: var(--primary); margin-bottom: 20px; }
-        .service-card h3 { font-family: 'Montserrat', sans-serif; margin-bottom: 15px; font-size: 1.2rem; }
-
-        /* PORTFÓLIO */
-        .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 20px; }
-        .portfolio-item { position: relative; height: 350px; overflow: hidden; }
-        .portfolio-item img { width: 100%; height: 100%; object-fit: cover; }
-        .portfolio-overlay { position: absolute; inset: 0; background: rgba(26,37,47,0.9); opacity: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; transition: var(--transition); padding: 20px; }
-        .portfolio-item:hover .portfolio-overlay { opacity: 1; }
-
-        /* CONTATO */
-        .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
-        form input, form textarea { width: 100%; padding: 15px; margin-bottom: 15px; border: 1px solid #ddd; font-family: inherit; }
-        
-        .whatsapp-fixed { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; z-index: 1000; text-decoration: none; }
-
-        @media (max-width: 768px) {
-            .nav-links { display: none; }
-            .contact-container { grid-template-columns: 1fr; }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#181a1a">
+  <title>Vidraçaria Master | Fachadas, guarda-corpos e esquadrias</title>
+  <meta name="description" content="Soluções em vidro para obras comerciais e residenciais. Conheça as aplicações de fachadas, guarda-corpos e esquadrias e prepare seu pedido de orçamento.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Vidraçaria Master | Vidro sob medida">
+  <meta property="og:description" content="Fachadas, guarda-corpos e esquadrias para obras comerciais e residenciais.">
+  <link rel="icon" href="media/master.png" type="image/png">
+  <link rel="preload" href="media/barlow.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <script src="scroll-film.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#home">Pular para o conteúdo</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="#home" aria-label="Vidraçaria Master, início">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Vidraçaria<strong>Master</strong></span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#servicos">Soluções</a>
+        <a href="#portfolio">Aplicações</a>
+        <a href="#processo">Como funciona</a>
+      </nav>
+      <a class="button button-outline" href="#contato" data-cta>Orçamento <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
 
-    <header>
-        <nav class="container">
-            <a href="#" class="logo">VIDRO<span>MASTER</span></a>
-            <ul class="nav-links">
-                <li><a href="#home">Início</a></li>
-                <li><a href="#servicos">Serviços</a></li>
-                <li><a href="#portfolio">Projetos</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <section id="home" class="hero">
-        <div class="container">
-            <h1>Soluções em Vidro para Grandes Desafios.</h1>
-            <p>Especializada em fachadas corporativas, envidraçamentos estruturais e projetos residenciais de alto padrão sob normas ABNT.</p>
-            <a href="#contato" class="btn btn-primary">Falar com Consultor</a>
+  <main id="home">
+    <section class="hero" aria-labelledby="titulo">
+      <picture class="hero-image">
+        <source media="(max-width: 699px)" srcset="media/fachada-mobile.webp" width="700" height="590">
+        <img src="media/fachada.webp" width="1120" height="1344" fetchpriority="high" alt="Fachada ilustrativa com painéis de vidro e perfis metálicos escuros">
+      </picture>
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">Vidro para arquitetura</p>
+          <h1 id="titulo">Vidro sob medida<br> para <em>grandes vãos.</em></h1>
+          <p>Fachadas, guarda-corpos e esquadrias para obras comerciais e residenciais.</p>
+          <div class="hero-actions">
+            <a href="#contato" class="button button-primary" data-cta="principal">Solicitar orçamento <span aria-hidden="true">↗</span></a>
+            <a href="#servicos" class="text-link">Ver soluções <span aria-hidden="true">↓</span></a>
+          </div>
         </div>
+      </div>
+      <div class="hero-note wrap">Referência de fachada em vidro</div>
     </section>
 
-    <section id="servicos">
-        <div class="container">
-            <div class="section-title">
-                <h2>Nossos Serviços</h2>
-                <div class="underline"></div>
-            </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <i class="fas fa-building"></i>
-                    <h3>Pele de Vidro</h3>
-                    <p>Envidraçamento de fachadas comerciais com isolamento térmico e acústico superior.</p>
-                </div>
-                <div class="service-card">
-                    <i class="fas fa-shield-alt"></i>
-                    <h3>Guarda-Corpos</h3>
-                    <p>Sistemas em vidro laminado e temperado com fixação oculta ou aço inox escovado.</p>
-                </div>
-                <div class="service-card">
-                    <i class="fas fa-door-open"></i>
-                    <h3>Esquadrias Premium</h3>
-                    <p>Portas e janelas de grandes vãos para integração de ambientes residenciais.</p>
-                </div>
-            </div>
+    <section class="services surface" id="servicos" aria-labelledby="solucoes">
+      <div class="wrap services-layout">
+        <div class="section-heading">
+          <p class="eyebrow">Soluções em vidro</p>
+          <h2 id="solucoes">O vidro certo para cada aplicação.</h2>
+          <p>O uso do ambiente, as medidas do vão e o tipo de abertura orientam a escolha do sistema.</p>
         </div>
+        <div class="services-list">
+          <article>
+            <h3>Pele de vidro</h3>
+            <p>Envidraçamento para fachadas comerciais. O projeto pode prever diferentes acabamentos, níveis de transparência e formas de controle solar.</p>
+            <a class="text-link" href="#contato" data-service="Pele de vidro">Orçar fachada <span aria-hidden="true">↗</span></a>
+          </article>
+          <article>
+            <h3>Guarda-corpos</h3>
+            <p>Fechamentos em vidro para escadas, varandas e mezaninos. A configuração do vidro e a fixação são definidas conforme a aplicação.</p>
+            <a class="text-link" href="#contato" data-service="Guarda-corpos">Orçar guarda-corpo <span aria-hidden="true">↗</span></a>
+          </article>
+          <article>
+            <h3>Esquadrias</h3>
+            <p>Portas e janelas de vidro para integrar áreas internas e externas. A escolha da abertura considera o espaço disponível e o uso diário.</p>
+            <a class="text-link" href="#contato" data-service="Esquadrias">Orçar esquadrias <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="portfolio" style="background-color: var(--gray-bg);">
-        <div class="container">
-            <div class="section-title">
-                <h2>Projetos Executados</h2>
-                <div class="underline"></div>
-            </div>
-            <div class="portfolio-grid">
-                <div class="portfolio-item">
-                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1000" alt="Fachada Corporativa">
-                    <div class="portfolio-overlay">
-                        <h3>Centro Empresarial Delta</h3>
-                        <p>Fachada em vidro refletivo de alta performance.</p>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <img src="https://images.unsplash.com/photo-1667150594884-763a54e1bc1e?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Residência Luxo">
-                    <div class="portfolio-overlay">
-                        <h3>Residência Jardins</h3>
-                        <p>Envidraçamento total de living com vãos livres.</p>
-                    </div>
-                </div>
-            </div>
+    <section class="film" data-scroll-film aria-labelledby="luz">
+      <div class="film-stage">
+        <div class="film-image" aria-hidden="true">
+          <img src="media/varanda.webp" width="1024" height="576" loading="lazy" alt="">
+          <video playsinline muted preload="none" data-desktop="media/varanda.mp4" data-mobile="media/varanda-mobile.mp4"></video>
         </div>
+        <div class="film-inner wrap">
+          <p class="eyebrow">Vidro em perspectiva</p>
+          <h2 id="luz">Vista aberta<br> na varanda.</h2>
+          <p>Num guarda-corpo de vidro, a paisagem continua visível conforme você se move pela varanda.</p>
+          <div class="film-meter" aria-hidden="true"><span></span></div>
+        </div>
+      </div>
     </section>
 
-    <section id="contato">
-        <div class="container">
-            <div class="section-title">
-                <h2>Solicite uma Consultoria</h2>
-                <div class="underline"></div>
-            </div>
-            <div class="contact-container">
-                <div>
-                    <h3>Informações Técnicas</h3>
-                    <p style="margin: 20px 0;">Estamos preparados para atender arquitetos e construtoras com suporte técnico completo.</p>
-                    <p><i class="fas fa-map-marker-alt"></i> São Paulo, SP - Atendimento Nacional</p>
-                    <p><i class="fas fa-phone"></i> (11) 4004-0000</p>
-                </div>
-                <form action="#">
-                    <input type="text" placeholder="Nome / Empresa" required>
-                    <input type="email" placeholder="E-mail" required>
-                    <textarea rows="4" placeholder="Detalhes do projeto (Metragem, Local, Tipo de Vidro)"></textarea>
-                    <button type="submit" class="btn btn-primary" style="width: 100%; cursor: pointer;">Enviar Mensagem</button>
-                </form>
-            </div>
+    <section class="applications surface" id="portfolio" aria-labelledby="aplicacoes">
+      <div class="wrap">
+        <div class="section-heading applications-heading">
+          <div><p class="eyebrow">Referências visuais</p><h2 id="aplicacoes">Do interior à fachada.</h2></div>
+          <p>Exemplos ilustrativos de como o vidro pode ser aplicado em diferentes espaços.</p>
         </div>
+        <div class="gallery">
+          <figure>
+            <img src="media/esquadrias.webp" width="1120" height="840" loading="lazy" decoding="async" alt="Portas de correr envidraçadas ligando a sala a um jardim">
+            <figcaption><strong>Esquadrias de grandes vãos</strong><span>Integração entre sala e jardim</span></figcaption>
+          </figure>
+          <figure>
+            <img src="media/varanda.webp" width="1024" height="576" loading="lazy" decoding="async" alt="Varanda de uma casa contemporânea com guarda-corpo transparente">
+            <figcaption><strong>Guarda-corpo transparente</strong><span>Vista livre da varanda</span></figcaption>
+          </figure>
+        </div>
+      </div>
     </section>
 
-    <a href="#" class="whatsapp-fixed"><i class="fab fa-whatsapp"></i></a>
+    <section class="process surface" id="processo" aria-labelledby="etapas">
+      <div class="wrap process-layout">
+        <div class="section-heading"><p class="eyebrow">Como funciona</p><h2 id="etapas">Da ideia à instalação.</h2></div>
+        <ol>
+          <li><div><h3>Entender a obra</h3><p>Informe a cidade, o ambiente e o tipo de solução. Medidas aproximadas, fotos ou uma planta ajudam nessa primeira conversa.</p></div></li>
+          <li><div><h3>Definir o sistema</h3><p>A avaliação do local orienta a escolha do vidro, dos perfis e das fixações. Escopo e prazo são combinados na proposta.</p></div></li>
+          <li><div><h3>Planejar a instalação</h3><p>Com a proposta aprovada, são acertadas as medidas finais e as condições de acesso para programar a execução.</p></div></li>
+        </ol>
+      </div>
+    </section>
 
-    <footer style="background: var(--dark); color: white; padding: 30px 0; text-align: center; font-size: 0.8rem;">
-        <p>&copy; 2026 Vidraçaria Master Engenharia. Todos os direitos reservados.</p>
-    </footer>
+    <section class="contact" id="contato" aria-labelledby="orcamento">
+      <div class="wrap contact-layout">
+        <div class="section-heading">
+          <p class="eyebrow">Orçamento</p>
+          <h2 id="orcamento">Conte sobre a sua obra.</h2>
+          <p>Separe o tipo de serviço, a cidade e as medidas aproximadas que você já tem.</p>
+          <p class="availability" data-contact-note>O canal de atendimento será divulgado aqui. Você já pode preparar e copiar o resumo do projeto.</p>
+          <noscript><p>O resumo interativo requer JavaScript.</p></noscript>
+        </div>
+        <form class="quote-form" hidden>
+          <div class="field">
+            <label for="service">Qual serviço você procura?</label>
+            <select id="service" name="servico" required>
+              <option value="">Selecione um serviço</option>
+              <option>Pele de vidro</option>
+              <option>Guarda-corpos</option>
+              <option>Esquadrias</option>
+              <option>Outro / Preciso de orientação</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="city">Cidade e UF <span>(opcional)</span></label>
+            <input id="city" name="cidade" maxlength="100" placeholder="Ex. São Paulo, SP">
+          </div>
+          <div class="field">
+            <label for="details">Detalhes <span>(opcional)</span></label>
+            <textarea id="details" name="detalhes" rows="3" maxlength="700" placeholder="Ex. Guarda-corpo para varanda de 4 metros"></textarea>
+          </div>
+          <button class="button button-primary" data-quote-action type="submit">Preparar resumo <span aria-hidden="true">↗</span></button>
+          <div class="quote-result" hidden>
+            <label for="quote-summary">Resumo do projeto</label>
+            <textarea id="quote-summary" readonly rows="4"></textarea>
+            <button class="button button-outline" type="button" data-copy>Copiar resumo</button>
+          </div>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
 
+  <footer class="footer surface">
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="#home" aria-label="Vidraçaria Master, início">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Vidraçaria<strong>Master</strong></span>
+      </a>
+      <a href="https://www.pexels.com/video/modern-architecture-with-glass-balcony-and-trees-40807485/">Vídeo ilustrativo por Alef Morais, Pexels</a>
+      <a href="#home">Voltar ao topo <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
 </body>
 </html>
